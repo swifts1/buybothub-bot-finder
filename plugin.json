@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "buybothub-bot-finder",
+  "version": "0.1.0",
+  "description": "BuyBotHub Bot Finder. Search BuyBotHub's public directory of ready-made bots by job or keyword and get each bot's description, maker, free try link and page link. Read-only, no sign-in. Independent. Not affiliated with or endorsed by xAI.",
+  "author": {
+    "name": "BuyBotHub",
+    "url": "https://www.buybothub.com"
+  },
+  "homepage": "https://www.buybothub.com/grok/finder",
+  "license": "MIT",
+  "keywords": [
+    "bots",
+    "templates",
+    "directory",
+    "buybothub",
+    "assistants"
+  ],
+  "extensions": {
+    "com.buybothub.plugin": {
+      "displayName": "BuyBotHub Bot Finder",
+      "logo": "https://www.buybothub.com/brand/buybothub-icon-512.png"
+    }
+  }
+}
