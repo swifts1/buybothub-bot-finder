@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "buybothub-bot-finder": {
+      "type": "streamable-http",
+      "url": "https://www.buybothub.com/mcp?plain=1"
+    }
+  }
+}
+
+
+
