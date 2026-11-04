@@ -1,0 +1,13 @@
+{
+  "name": "buybothub-bot-finder",
+  "displayName": "BuyBotHub Bot Finder",
+  "version": "1.0.0",
+  "description": "Find a ready-made bot for a job in plain words, from BuyBotHub's free directory. Search, see popular bots, read one bot's details, or list a bot you made. Free, no sign-in. Independent, not affiliated with xAI or Anysphere/Cursor.",
+  "author": {
+    "name": "BuyBotHub",
+    "url": "https://www.buybothub.com"
+  },
+  "homepage": "https://www.buybothub.com/grok/finder",
+  "license": "MIT",
+  "keywords": ["bots", "directory", "search", "mcp", "assistants"]
+}

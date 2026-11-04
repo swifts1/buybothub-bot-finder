@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "buybothub-bot-finder",
-  "version": "0.1.0",
-  "description": "BuyBotHub Bot Finder. Search BuyBotHub's public directory of ready-made bots by job or keyword and get each bot's description, maker, free try link and page link. Read-only, no sign-in. Independent. Not affiliated with or endorsed by xAI.",
+  "version": "1.0.0",
+  "description": "BuyBotHub Bot Finder. Find a ready-made bot for a job in plain words from BuyBotHub's free directory: search, popular bots, newest bots, categories with live counts, one bot's details, or list a bot you made. Free, no sign-in. Independent. Not affiliated with or endorsed by xAI or Anysphere/Cursor.",
   "author": {
     "name": "BuyBotHub",
     "url": "https://www.buybothub.com"
