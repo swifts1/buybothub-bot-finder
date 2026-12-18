@@ -1,3 +1,5 @@
+Find a ready-made AI bot for your job at https://www.buybothub.com. This plugin lets Cursor search the same directory.
+
 # BuyBotHub Bot Finder for Cursor
 
 Find a ready-made bot for a job, in plain words, from inside Cursor. It searches BuyBotHub's free directory of bots made by independent creators.
